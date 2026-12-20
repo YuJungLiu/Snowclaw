@@ -86,9 +86,7 @@
 
               One player gives a clue, like "the best place to watch the sunset". Everyone secretly picks the spot they think the others will pick, and heads there. No texting, no hints, no peeking at each other's maps.
 
-              When everyone has arrived, all the pins drop at once. Friends who chose the same place team up and keep playing together, until the whole group finally ends up in one spot. Can't go out? The online mode turns it into a timed map-guessing game: the round master hides the answer, and the closest guess scores the most.
-
-              Available in 8 languages.`,
+              When everyone has arrived, all the pins drop at once. Friends who chose the same place team up and keep playing together, until the whole group finally ends up in one spot. Can't go out? The online mode turns it into a timed map-guessing game: the round master hides the answer, and the closest guess scores the most.`,
               screenshots: [
                 '/assets/PR/Same_PR1.png',
                 '/assets/PR/Same_PR2.png',
