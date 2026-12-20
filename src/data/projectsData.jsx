@@ -57,7 +57,7 @@
               videoUrl: 'https://player.bilibili.com/player.html?isOutside=true&aid=113857854964045&bvid=BV1yjw2evEi1&cid=27967424408&p=1', 
               description: `"Psyqualogy" is a virtual desktop pet game developed in collaboration with a well-known IP that boasts over 1 million followers across the web, focusing on a relaxing, casual, and idle-farming experience.
                
-              The game is slated for release in Q1 2027, now currently under active development.`, 
+              The game is slated for release in Q1 2027, now currently under active development.`,
               screenshots: [
                 // '/assets/PR/Psy_PR1.png',
                 // '/assets/portfolio/Wan_P_2.jpg',
@@ -65,6 +65,34 @@
                 // '/assets/portfolio/Wan_P_4.jpg',
                 // '/assets/portfolio/Wan_P_5.jpg',
                 // '/assets/portfolio/Wan_P_6.jpg',
+              ]
+            }
+          },
+          {
+            id: 'sameplacewego',
+            tag: 'Real-world Party Game',
+            title: 'Same Place We Go',
+            img: '/assets/Same_1.png',
+            fullWidth: true,
+            details: {
+              coverImg: '/assets/Same_2.png',
+              subtitle: 'Real-world Party Game · 集合挑戰',
+              externalLink: 'https://www.sameplacewego.com',
+              year: '2026',
+              contribution: 'Game Direct (Concept, UIUX Design, Development)',
+              credits: '劉有容(Liu Yu-Jung)',
+              videoUrl: 'https://www.youtube.com/embed/Y3V-BzyphGM',
+              description: `Same Place We Go is a free party game for 2–8 friends, played right in the phone browser. No app, no sign-up.
+
+              One player gives a clue, like "the best place to watch the sunset". Everyone secretly picks the spot they think the others will pick, and heads there. No texting, no hints, no peeking at each other's maps.
+
+              When everyone has arrived, all the pins drop at once. Friends who chose the same place team up and keep playing together, until the whole group finally ends up in one spot. Can't go out? The online mode turns it into a timed map-guessing game: the round master hides the answer, and the closest guess scores the most.
+
+              Available in 8 languages.`,
+              screenshots: [
+                '/assets/PR/Same_PR1.png',
+                '/assets/PR/Same_PR2.png',
+                '/assets/PR/Same_PR3.png',
               ]
             }
           },
